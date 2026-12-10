@@ -24,22 +24,6 @@ keshav_portfolio/
 ├── styles.css
 ├── script.js
 │
-├── Topic-1 How to run js/
-├── Topic-2 Types of Js/
-├── Topic-3 var let const/
-├── Topic-4 Type Coercion/
-├── Topic-5 String Literal/
-├── Topic-6 Scope/
-├── Topic-7 Function/
-├── Topic-8 Closure/
-├── Topic-9 Array/
-├── Topic-10 Object/
-├── Topic-11 ES Module/
-├── Topic-12 Object-Destructing/
-├── Topic-13 Dom/
-├── Topic-14 Events/
-├── Topic-15 Promise/
-│
 └── README.md
 ```
 
