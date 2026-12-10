@@ -1,0 +1,1265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Keshav Kumar | Java & Spring Boot Developer</title>
+  <meta name="description" content="Portfolio of Keshav Kumar — B.Tech CSE (2026) specializing in Java, Spring Boot, Spring Security, Hibernate/JPA, and high-performance RESTful APIs." />
+  <meta name="keywords" content="Keshav Kumar, Java Developer, Spring Boot, Hibernate, JPA, MySQL, REST API, Portfolio, Software Engineer, Gurugram" />
+  <meta name="author" content="Keshav Kumar" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Keshav Kumar — Java Developer Portfolio" />
+  <meta property="og:description" content="Explore projects, backend architecture, and technical skills of Java & Spring Boot Engineer Keshav Kumar." />
+  <meta property="og:type" content="website" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400;1,600&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-audio="off">
+
+  <!-- Clean Ambient Backdrop -->
+  <div class="aurora-backdrop" aria-hidden="true"></div>
+  <div class="grid-overlay" aria-hidden="true"></div>
+
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress-container">
+    <div class="scroll-progress-bar" id="scrollBar"></div>
+  </div>
+
+  <!-- Toast Notification System -->
+  <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+
+  <!-- Navigation -->
+  <header class="navbar-wrapper">
+    <nav class="navbar" id="navbar">
+      <a href="#hero" class="nav-brand">
+        <span class="brand-bracket">&lt;</span>
+        <span class="brand-text">Keshav.dev</span>
+        <span class="brand-bracket">/&gt;</span>
+        <span class="brand-tag">JAVA</span>
+      </a>
+
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#architecture" class="nav-link">Architecture</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#timeline" class="nav-link">Journey</a></li>
+        <li><a href="#resume-hub" class="nav-link highlight-link">Resume</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <!-- Audio SFX Toggle -->
+        <button class="icon-btn" id="audioToggle" aria-label="Toggle Sound Effects" title="Toggle Sound FX">
+          <svg class="sfx-icon sfx-off" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 5L6 9H2v6h4l5 4V5z"/><line x1="23" y1="9" x2="17" y2="15"/><line x1="17" y1="9" x2="23" y2="15"/></svg>
+          <svg class="sfx-icon sfx-on" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07"/></svg>
+        </button>
+
+        <!-- Quick Resume Download Button -->
+        <a href="Keshav_Kumar_Resume_1.pdf" download="Keshav_Kumar_Resume.pdf" class="btn btn-outline btn-sm magnetic" id="topResumeBtn">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          <span>Resume</span>
+        </a>
+
+        <!-- Contact CTA -->
+        <a href="#contact" class="btn btn-primary btn-sm magnetic">
+          <span>Let's Talk</span>
+        </a>
+
+        <!-- Mobile Hamburger Toggle -->
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section class="hero-section" id="hero">
+      <div class="hero-container">
+        <div class="hero-content">
+          <!-- Availability Badge -->
+          <div class="status-badge-wrapper">
+            <span class="pulse-indicator"></span>
+            <span class="status-badge-text">Seeking Entry-Level Java Developer Opportunities · 2026 Batch</span>
+          </div>
+
+          <!-- Main Hero Headline -->
+          <h1 class="hero-title">
+            Hi, I'm <span class="gradient-text">Keshav Kumar</span>
+            <span class="wave-emoji">👋</span>
+          </h1>
+
+          <!-- Typewriter Dynamic Role -->
+          <div class="hero-subtitle-container">
+            <span class="terminal-prompt">$</span>
+            <span class="typewriter-text" id="typewriter"></span>
+            <span class="typewriter-cursor">|</span>
+          </div>
+
+          <!-- Bio Lead -->
+          <p class="hero-description">
+            B.Tech CSE Graduate (2026) with hands-on experience in Core Java, OOP, JDBC, Servlets, 
+            <strong>Spring Boot</strong>, <strong>Spring Data JPA / Hibernate</strong>, <strong>MySQL</strong>, 
+            and <strong>JWT+RSA secure RESTful APIs</strong>. Focused on layered architecture and clean backend craft.
+          </p>
+
+          <!-- Action Buttons -->
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary btn-lg magnetic">
+              <span>View Projects</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </a>
+
+            <button class="btn btn-outline btn-lg magnetic" id="openResumeModalBtn">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+              <span>View Resume</span>
+            </button>
+
+            <button class="btn btn-ghost btn-lg copy-email-btn" data-email="keshav93a@gmail.com" title="Click to copy email">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              <span>Copy Email</span>
+            </button>
+          </div>
+
+          <!-- Hero Metrics Bar -->
+          <div class="hero-metrics">
+            <div class="metric-card">
+              <span class="metric-value counter" data-target="7.6">0</span>
+              <span class="metric-unit">/ 10</span>
+              <span class="metric-label">Gurugram Univ GPA</span>
+            </div>
+            <div class="metric-divider"></div>
+            <div class="metric-card">
+              <span class="metric-value counter" data-target="3">0</span>
+              <span class="metric-unit">+</span>
+              <span class="metric-label">Full-Stack & Backend Apps</span>
+            </div>
+            <div class="metric-divider"></div>
+            <div class="metric-card">
+              <span class="metric-value">100%</span>
+              <span class="metric-label">Layered MVC Architecture</span>
+            </div>
+            <div class="metric-divider"></div>
+            <div class="metric-card">
+              <span class="metric-value">JWT+RSA</span>
+              <span class="metric-label">Cryptographic Auth Flow</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Interactive Spring Boot Terminal Preview -->
+        <div class="hero-code-wrapper">
+          <div class="code-window" data-tilt>
+            <div class="code-header">
+              <div class="window-controls">
+                <span class="dot red"></span>
+                <span class="dot yellow"></span>
+                <span class="dot green"></span>
+              </div>
+              <div class="code-tabs">
+                <button class="code-tab active" data-tab="tab-controller">EventHubController.java</button>
+                <button class="code-tab" data-tab="tab-service">EventService.java</button>
+                <button class="code-tab" data-tab="tab-api">REST Sandbox</button>
+              </div>
+              <div class="spring-tag">
+                <span class="leaf-icon">🌱</span> Spring Boot 3.x
+              </div>
+            </div>
+
+            <!-- Code Tab 1: Controller -->
+            <div class="code-tab-content active" id="tab-controller">
+              <pre><code><span class="k-anno">@RestController</span>
+<span class="k-anno">@RequestMapping</span>(<span class="str">"/api/v1/events"</span>)
+<span class="k-anno">@CrossOrigin</span>(origins = <span class="str">"*"</span>)
+<span class="k-kw">public class</span> <span class="cls">EventHubController</span> {
+
+    <span class="k-kw">private final</span> <span class="cls">EventService</span> <span class="var">eventService</span>;
+
+    <span class="k-anno">@Autowired</span>
+    <span class="k-kw">public</span> <span class="fn">EventHubController</span>(<span class="cls">EventService</span> <span class="var">eventService</span>) {
+        <span class="k-kw">this</span>.<span class="var">eventService</span> = <span class="var">eventService</span>;
+    }
+
+    <span class="k-anno">@GetMapping</span>(<span class="str">"/upcoming"</span>)
+    <span class="k-anno">@PreAuthorize</span>(<span class="str">"hasAnyRole('CUSTOMER', 'ADMIN')"</span>)
+    <span class="k-kw">public</span> <span class="cls">ResponseEntity</span>&lt;<span class="cls">List</span>&lt;<span class="cls">EventDTO</span>&gt;&gt; <span class="fn">getUpcomingEvents</span>() {
+        <span class="cls">List</span>&lt;<span class="cls">EventDTO</span>&gt; <span class="var">events</span> = <span class="var">eventService</span>.<span class="fn">fetchActiveEvents</span>();
+        <span class="k-kw">return</span> <span class="cls">ResponseEntity</span>.<span class="fn">ok</span>(<span class="var">events</span>);
+    }
+}</code></pre>
+            </div>
+
+            <!-- Code Tab 2: Service -->
+            <div class="code-tab-content" id="tab-service">
+              <pre><code><span class="k-anno">@Service</span>
+<span class="k-anno">@Transactional</span>(readOnly = <span class="k-kw">true</span>)
+<span class="k-kw">public class</span> <span class="cls">EventServiceImpl</span> <span class="k-kw">implements</span> <span class="cls">EventService</span> {
+
+    <span class="k-kw">private final</span> <span class="cls">EventRepository</span> <span class="var">eventRepo</span>;
+
+    <span class="k-anno">@Override</span>
+    <span class="k-kw">public</span> <span class="cls">List</span>&lt;<span class="cls">EventDTO</span>&gt; <span class="fn">fetchActiveEvents</span>() {
+        <span class="k-kw">return</span> <span class="var">eventRepo</span>.<span class="fn">findByStatusOrderByDateAsc</span>(<span class="str">"ACTIVE"</span>)
+            .<span class="fn">stream</span>()
+            .<span class="fn">map</span>(<span class="var">EventMapper</span>::<span class="fn">toDto</span>)
+            .<span class="fn">collect</span>(<span class="cls">Collectors</span>.<span class="fn">toList</span>());
+    }
+}</code></pre>
+            </div>
+
+            <!-- Code Tab 3: Interactive REST Sandbox -->
+            <div class="code-tab-content" id="tab-api">
+              <div class="sandbox-container">
+                <div class="sandbox-request-bar">
+                  <span class="http-badge get">GET</span>
+                  <input type="text" class="sandbox-input" value="/api/v1/events/upcoming" readonly />
+                  <button class="btn btn-sm btn-accent" id="runApiDemoBtn">
+                    <span>Send Request</span>
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+                  </button>
+                </div>
+                <div class="sandbox-response-meta">
+                  <span class="response-status" id="sandboxStatus"><span class="status-dot"></span> Status: 200 OK</span>
+                  <span class="response-time" id="sandboxTime">Latency: 38ms</span>
+                </div>
+                <pre class="sandbox-output" id="sandboxJson"><code>{
+  "status": "success",
+  "developer": "Keshav Kumar",
+  "data": [
+    {
+      "id": 101,
+      "title": "Spring Boot Microservices Summit 2026",
+      "organizer": "Gurugram Tech Hub",
+      "capacity": 500,
+      "authRequirement": "JWT_RSA256"
+    }
+  ]
+}</code></pre>
+              </div>
+            </div>
+
+            <div class="code-footer">
+              <div class="status-indicator">
+                <span class="pulse-green"></span>
+                <span>Spring Boot Embedded Tomcat :8080 Active</span>
+              </div>
+              <div class="code-hint">Click tabs to inspect code & test API</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Scroll Hint -->
+      <a href="#about" class="hero-scroll-indicator" aria-label="Scroll down">
+        <span class="scroll-mouse">
+          <span class="scroll-wheel"></span>
+        </span>
+        <span class="scroll-text">Explore Keshav's Stack</span>
+      </a>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section class="section" id="about">
+      <div class="section-container">
+        <div class="section-header" data-reveal>
+          <span class="section-tag">// 01. ABOUT ME</span>
+          <h2 class="section-title">Backend Precision. <span class="gradient-text">Layered Resilience.</span></h2>
+          <p class="section-subtitle">Bridging algorithms, database persistence, and bulletproof business services.</p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-card story-card spotlight-card" data-tilt data-reveal style="--reveal-delay: 0ms;">
+            <div class="card-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+            </div>
+            <h3>Who I Am</h3>
+            <p>
+              I am a <strong>Bachelor of Technology in Computer Science & Engineering</strong> student at 
+              <strong>Gurugram University (Expected Graduation: May 2026, GPA: 7.6/10.0)</strong>. 
+              My journey is rooted in an unwavering passion for <strong>backend systems, clean architecture, and data structures</strong>.
+            </p>
+            <p>
+              Rather than just building superficial wrappers, I delve deep into <strong>how the Java Virtual Machine runs</strong>, 
+              how <strong>Hibernate optimizes SQL queries</strong>, how <strong>Spring Security authenticates stateless JWT claims</strong>, 
+              and how to structure multi-tiered web systems that don't crumble under concurrency.
+            </p>
+          </div>
+
+          <div class="about-card philosophy-card spotlight-card" data-tilt data-reveal style="--reveal-delay: 110ms;">
+            <div class="card-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+            </div>
+            <h3>Engineering Values</h3>
+            <ul class="value-list">
+              <li>
+                <strong>Layered Separation:</strong> Strict isolation of Controllers, Business Logic Services, and JPA Repositories.
+              </li>
+              <li>
+                <strong>Data Integrity:</strong> Declarative database transactions (<code>@Transactional</code>), ACID compliance, and schema migrations.
+              </li>
+              <li>
+                <strong>Stateless Security:</strong> Cryptographic signatures using RSA-2048 key pairs with JWT role-based access control (RBAC).
+              </li>
+              <li>
+                <strong>Algorithmic Efficiency:</strong> Practical application of time/space complexity, hash structures, and tree traversal in Java.
+              </li>
+            </ul>
+          </div>
+
+          <div class="about-card profile-highlights spotlight-card" data-tilt data-reveal style="--reveal-delay: 220ms;">
+            <div class="card-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+            </div>
+            <h3>Quick Profile</h3>
+            <div class="meta-row">
+              <span class="meta-label">Location:</span>
+              <span class="meta-val">Gurugram, Haryana, India</span>
+            </div>
+            <div class="meta-row">
+              <span class="meta-label">Languages:</span>
+              <span class="meta-val">English (Full Professional) · Hindi (Full Professional)</span>
+            </div>
+            <div class="meta-row">
+              <span class="meta-label">Education:</span>
+              <span class="meta-val">B.Tech CSE, Gurugram University (2026)</span>
+            </div>
+            <div class="meta-row">
+              <span class="meta-label">Specialization:</span>
+              <span class="meta-val">Java · Spring Boot · Hibernate · REST</span>
+            </div>
+            <div class="meta-row">
+              <span class="meta-label">Status:</span>
+              <span class="meta-val badge-avail">Available for Full-time Roles / Internships</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ARCHITECTURE FLOW SECTION -->
+    <section class="section alt-bg" id="architecture">
+      <div class="section-container">
+        <div class="section-header" data-reveal>
+          <span class="section-tag">// 02. ARCHITECTURAL BLUEPRINT</span>
+          <h2 class="section-title">How I Build <span class="gradient-text">Backend Systems</span></h2>
+          <p class="section-subtitle">A clean 4-tier layered architecture ensures maintainability, decoupled concerns, and scalable testing.</p>
+        </div>
+
+        <div class="pipeline-container">
+          <!-- Stage 1 -->
+          <div class="pipeline-card spotlight-card" data-tilt data-reveal style="--reveal-delay: 0ms;">
+            <div class="pipe-header">
+              <span class="pipe-number">01</span>
+              <h4>Presentation Layer</h4>
+            </div>
+            <div class="pipe-tech">Spring MVC / @RestController</div>
+            <p>Handles incoming HTTP requests, validates DTO payloads (<code>@Valid</code>), manages session state & maps HTTP status codes.</p>
+            <div class="pipe-pill">DTO Validation · JSON Serialization · Swagger</div>
+          </div>
+
+          <div class="pipe-connector" aria-hidden="true">
+            <span class="connector-arrow">➔</span>
+          </div>
+
+          <!-- Stage 2 -->
+          <div class="pipeline-card spotlight-card" data-tilt data-reveal style="--reveal-delay: 120ms;">
+            <div class="pipe-header">
+              <span class="pipe-number">02</span>
+              <h4>Service / Security</h4>
+            </div>
+            <div class="pipe-tech">Spring Service & Security</div>
+            <p>Executes core business logic, orchestrates workflows, manages RSA-signed JWT token checks, and guarantees atomic <code>@Transactional</code> boundaries.</p>
+            <div class="pipe-pill">RBAC · RSA Key Signing · Exception Handling</div>
+          </div>
+
+          <div class="pipe-connector" aria-hidden="true">
+            <span class="connector-arrow">➔</span>
+          </div>
+
+          <!-- Stage 3 -->
+          <div class="pipeline-card spotlight-card" data-tilt data-reveal style="--reveal-delay: 240ms;">
+            <div class="pipe-header">
+              <span class="pipe-number">03</span>
+              <h4>Persistence Layer</h4>
+            </div>
+            <div class="pipe-tech">Spring Data JPA / Hibernate</div>
+            <p>Maps relational entities using JPA annotations, handles 1st & 2nd level caching, executes optimized JPQL & derived query methods.</p>
+            <div class="pipe-pill">ORM Mappings · Lazy Fetching · JPQL</div>
+          </div>
+
+          <div class="pipe-connector" aria-hidden="true">
+            <span class="connector-arrow">➔</span>
+          </div>
+
+          <!-- Stage 4 -->
+          <div class="pipeline-card spotlight-card" data-tilt data-reveal style="--reveal-delay: 360ms;">
+            <div class="pipe-header">
+              <span class="pipe-number">04</span>
+              <h4>Database Engine</h4>
+            </div>
+            <div class="pipe-tech">MySQL Relational DB</div>
+            <p>Stores structured relational tables with foreign key constraints, indexed searches, normalized schema designs, and ACID transaction safety.</p>
+            <div class="pipe-pill">ACID · Foreign Keys · Indexes · Connection Pooling</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TECHNICAL SKILLS SECTION -->
+    <section class="section" id="skills">
+      <div class="section-container">
+        <div class="section-header" data-reveal>
+          <span class="section-tag">// 03. TECHNICAL CAPABILITIES</span>
+          <h2 class="section-title">The Engineering <span class="gradient-text">Toolkit</span></h2>
+          <p class="section-subtitle">Proficiencies acquired through university coursework, intensive full-stack bootcamps, and real-world project builds.</p>
+        </div>
+
+        <!-- Category Filter Buttons -->
+        <div class="skills-filter-nav">
+          <button class="filter-btn active" data-filter="all">All Skills</button>
+          <button class="filter-btn" data-filter="backend">Backend & Frameworks</button>
+          <button class="filter-btn" data-filter="languages">Languages & Core</button>
+          <button class="filter-btn" data-filter="database">Databases & ORM</button>
+          <button class="filter-btn" data-filter="tools">Tools & Frontend</button>
+        </div>
+
+        <!-- Skills Grid -->
+        <div class="skills-grid" id="skillsGrid">
+
+          <!-- Core Java -->
+          <div class="skill-box spotlight-card" data-category="languages" data-tilt data-reveal style="--reveal-delay: 0ms;">
+            <div class="skill-box-top">
+              <div class="skill-icon java-icon">☕</div>
+              <div class="skill-name-wrap">
+                <h4>Core Java</h4>
+                <span class="skill-level-text">Advanced Core</span>
+              </div>
+            </div>
+            <p class="skill-desc">OOP, Collections Framework, Multithreading, Generics, Stream API, Exception Handling, Lambdas.</p>
+            <div class="skill-progress-wrap">
+              <div class="skill-progress-track">
+                <div class="skill-progress-bar" style="--percent: 92%;"></div>
+              </div>
+              <span class="percent-label">92%</span>
+            </div>
+          </div>
+
+          <!-- Spring Boot -->
+          <div class="skill-box spotlight-card" data-category="backend" data-tilt data-reveal style="--reveal-delay: 60ms;">
+            <div class="skill-box-top">
+              <div class="skill-icon spring-icon">🌱</div>
+              <div class="skill-name-wrap">
+                <h4>Spring Boot</h4>
+                <span class="skill-level-text">Framework Specialist</span>
+              </div>
+            </div>
+            <p class="skill-desc">Auto-configuration, Spring MVC, REST controllers, Dependency Injection, application profiles, Maven setup.</p>
+            <div class="skill-progress-wrap">
+              <div class="skill-progress-track">
+                <div class="skill-progress-bar" style="--percent: 90%;"></div>
+              </div>
+              <span class="percent-label">90%</span>
+            </div>
+          </div>
+
+          <!-- Spring Security & JWT -->
+          <div class="skill-box spotlight-card" data-category="backend" data-tilt data-reveal style="--reveal-delay: 120ms;">
+            <div class="skill-box-top">
+              <div class="skill-icon lock-icon">🔐</div>
+              <div class="skill-name-wrap">
+                <h4>Spring Security & JWT</h4>
+                <span class="skill-level-text">Auth & Encryption</span>
+              </div>
+            </div>
+            <p class="skill-desc">RSA 2048-bit key-pair asymmetric signing, role-based access control (RBAC), security filters, stateless tokens.</p>
+            <div class="skill-progress-wrap">
+              <div class="skill-progress-track">
+                <div class="skill-progress-bar" style="--percent: 85%;"></div>
+              </div>
+              <span class="percent-label">85%</span>
+            </div>
+          </div>
+
+          <!-- Hibernate & Spring Data JPA -->
+          <div class="skill-box spotlight-card" data-category="database" data-tilt data-reveal style="--reveal-delay: 180ms;">
+            <div class="skill-box-top">
+              <div class="skill-icon jpa-icon">🗄️</div>
+              <div class="skill-name-wrap">
+                <h4>Hibernate & JPA</h4>
+                <span class="skill-level-text">ORM & Persistence</span>
+              </div>
+            </div>
+            <p class="skill-desc">Entity relationships (@OneToMany, @ManyToMany), JPQL, dirty checking, pagination, transactional boundaries.</p>
+            <div class="skill-progress-wrap">
+              <div class="skill-progress-track">
+                <div class="skill-progress-bar" style="--percent: 88%;"></div>
+              </div>
+              <span class="percent-label">88%</span>
+            </div>
+          </div>
+
+          <!-- MySQL & SQL -->
+          <div class="skill-box spotlight-card" data-category="database" data-tilt data-reveal style="--reveal-delay: 240ms;">
+            <div class="skill-box-top">
+              <div class="skill-icon db-icon">🐬</div>
+              <div class="skill-name-wrap">
+                <h4>MySQL & Relational SQL</h4>
+                <span class="skill-level-text">Data Modeling</span>
+              </div>
+            </div>
+            <p class="skill-desc">Schema normalization, complex JOIN queries, foreign key constraints, indexes, transaction isolation.</p>
+            <div class="skill-progress-wrap">
+              <div class="skill-progress-track">
+                <div class="skill-progress-bar" style="--percent: 86%;"></div>
+              </div>
+              <span class="percent-label">86%</span>
+            </div>
+          </div>
+
+          <!-- Data Structures & Algorithms -->
+          <div class="skill-box spotlight-card" data-category="languages" data-tilt data-reveal style="--reveal-delay: 60ms;">
+            <div class="skill-box-top">
+              <div class="skill-icon dsa-icon">🧠</div>
+              <div class="skill-name-wrap">
+                <h4>DSA in Java</h4>
+                <span class="skill-level-text">Algorithmic Foundation</span>
+              </div>
+            </div>
+            <p class="skill-desc">Arrays, Linked Lists, Stacks, Queues, Binary Trees, Recursion, Sorting, Time & Space Complexity analysis.</p>
+            <div class="skill-progress-wrap">
+              <div class="skill-progress-track">
+                <div class="skill-progress-bar" style="--percent: 84%;"></div>
+              </div>
+              <span class="percent-label">84%</span>
+            </div>
+          </div>
+
+          <!-- RESTful Web Services -->
+          <div class="skill-box spotlight-card" data-category="backend" data-tilt data-reveal style="--reveal-delay: 120ms;">
+            <div class="skill-box-top">
+              <div class="skill-icon api-icon">⚡</div>
+              <div class="skill-name-wrap">
+                <h4>RESTful Web APIs</h4>
+                <span class="skill-level-text">API Design</span>
+              </div>
+            </div>
+            <p class="skill-desc">Standard HTTP verbs, proper status codes, payload validation, unified error responses, Postman testing.</p>
+            <div class="skill-progress-wrap">
+              <div class="skill-progress-track">
+                <div class="skill-progress-bar" style="--percent: 89%;"></div>
+              </div>
+              <span class="percent-label">89%</span>
+            </div>
+          </div>
+
+          <!-- Servlets, JSP & JDBC -->
+          <div class="skill-box spotlight-card" data-category="backend" data-tilt data-reveal style="--reveal-delay: 180ms;">
+            <div class="skill-box-top">
+              <div class="skill-icon servlet-icon">⚙️</div>
+              <div class="skill-name-wrap">
+                <h4>Servlets, JSP & JDBC</h4>
+                <span class="skill-level-text">Java Enterprise Basics</span>
+              </div>
+            </div>
+            <p class="skill-desc">HttpServlet lifecycle, session management, PreparedStatement SQL injections defense, connection pooling.</p>
+            <div class="skill-progress-wrap">
+              <div class="skill-progress-track">
+                <div class="skill-progress-bar" style="--percent: 82%;"></div>
+              </div>
+              <span class="percent-label">82%</span>
+            </div>
+          </div>
+
+          <!-- Tools: Git, IntelliJ, Maven -->
+          <div class="skill-box spotlight-card" data-category="tools" data-tilt data-reveal style="--reveal-delay: 240ms;">
+            <div class="skill-box-top">
+              <div class="skill-icon git-icon">🛠️</div>
+              <div class="skill-name-wrap">
+                <h4>Git, Maven & IntelliJ</h4>
+                <span class="skill-level-text">Developer Ecosystem</span>
+              </div>
+            </div>
+            <p class="skill-desc">Version control (branches, pull requests), Maven dependency resolution & build plugins, IntelliJ IDEA debugging.</p>
+            <div class="skill-progress-wrap">
+              <div class="skill-progress-track">
+                <div class="skill-progress-bar" style="--percent: 88%;"></div>
+              </div>
+              <span class="percent-label">88%</span>
+            </div>
+          </div>
+
+          <!-- Frontend: HTML5, CSS3, Thymeleaf -->
+          <div class="skill-box spotlight-card" data-category="tools" data-tilt data-reveal style="--reveal-delay: 300ms;">
+            <div class="skill-box-top">
+              <div class="skill-icon web-icon">🌐</div>
+              <div class="skill-name-wrap">
+                <h4>Thymeleaf, HTML & CSS</h4>
+                <span class="skill-level-text">Server-Side Views</span>
+              </div>
+            </div>
+            <p class="skill-desc">Dynamic server-rendered template expressions, responsive UI layout, form binding, CSRF token integration.</p>
+            <div class="skill-progress-wrap">
+              <div class="skill-progress-track">
+                <div class="skill-progress-bar" style="--percent: 80%;"></div>
+              </div>
+              <span class="percent-label">80%</span>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Core Tech Strip -->
+        <div class="tech-marquee-wrapper" aria-hidden="true">
+          <div class="tech-marquee-track">
+            <span>CORE JAVA</span>
+            <span>•</span>
+            <span>SPRING BOOT</span>
+            <span>•</span>
+            <span>SPRING SECURITY</span>
+            <span>•</span>
+            <span>HIBERNATE / JPA</span>
+            <span>•</span>
+            <span>MYSQL</span>
+            <span>•</span>
+            <span>JWT AUTHENTICATION</span>
+            <span>•</span>
+            <span>REST APIS</span>
+            <span>•</span>
+            <span>THYMELEAF</span>
+            <span>•</span>
+            <span>MAVEN</span>
+            <span>•</span>
+            <span>DATA STRUCTURES</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURED PROJECTS SECTION -->
+    <section class="section alt-bg" id="projects">
+      <div class="section-container">
+        <div class="section-header" data-reveal>
+          <span class="section-tag">// 04. PRODUCTION-READY CODE</span>
+          <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+          <p class="section-subtitle">Real-world applications showcasing architectural rigor, authentication flows, and relational persistence.</p>
+        </div>
+
+        <div class="projects-list">
+
+          <!-- PROJECT 1: EventHub -->
+          <article class="project-showcase featured-project spotlight-card" data-tilt data-reveal>
+            <div class="project-badge-row">
+              <span class="project-tag-featured">⭐ Flagship Backend API</span>
+              <span class="project-year">2026</span>
+            </div>
+
+            <div class="project-grid">
+              <div class="project-details">
+                <div class="project-header">
+                  <span class="project-index-num">PROJECT_01</span>
+                  <h3 class="project-heading">EventHub — Secure Spring Boot REST API</h3>
+                </div>
+
+                <p class="project-summary">
+                  A production-grade, secure RESTful API service engineered for event scheduling, seat reservations, 
+                  and multi-role identity management. Designed with zero-trust principles, asymmetric RSA cryptography, 
+                  and strict HTTP contract standards.
+                </p>
+
+                <div class="project-highlights">
+                  <div class="highlight-item">
+                    <span class="check-icon">✓</span>
+                    <div>
+                      <strong>Asymmetric JWT & RSA Encryption:</strong>
+                      <span>Tokens signed with 2048-bit RSA key pairs, verifying role claims (<code>ADMIN</code>, <code>ORGANIZER</code>, <code>CUSTOMER</code>).</span>
+                    </div>
+                  </div>
+                  <div class="highlight-item">
+                    <span class="check-icon">✓</span>
+                    <div>
+                      <strong>Validated CRUD API Ecosystem:</strong>
+                      <span>Event booking pipelines, seat conflict prevention, automated status management, and custom global exception handling.</span>
+                    </div>
+                  </div>
+                  <div class="highlight-item">
+                    <span class="check-icon">✓</span>
+                    <div>
+                      <strong>Spring Data JPA & MySQL:</strong>
+                      <span>Normalized relational entities, foreign key referential integrity, and transaction boundaries.</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="tech-stack-pills">
+                  <span>Java</span>
+                  <span>Spring Boot 3</span>
+                  <span>Spring Security</span>
+                  <span>JWT & RSA</span>
+                  <span>Spring Data JPA</span>
+                  <span>MySQL</span>
+                  <span>Maven</span>
+                </div>
+
+                <div class="project-actions">
+                  <a href="https://github.com/keshav-144" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm magnetic">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                    <span>View Repository</span>
+                  </a>
+                  <button class="btn btn-primary btn-sm test-api-trigger magnetic" data-project="eventhub">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polygon points="10 8 16 12 10 16 10 8"/></svg>
+                    <span>Simulate API Call</span>
+                  </button>
+                </div>
+              </div>
+
+              <!-- Interactive Visual Mockup / API Card -->
+              <div class="project-visual">
+                <div class="visual-terminal">
+                  <div class="terminal-bar">
+                    <span class="term-circle red"></span>
+                    <span class="term-circle yellow"></span>
+                    <span class="term-circle green"></span>
+                    <span class="term-title">POST /api/v1/auth/login</span>
+                  </div>
+                  <div class="terminal-body">
+                    <div class="terminal-line"><span class="t-key">Host:</span> api.eventhub.internal</div>
+                    <div class="terminal-line"><span class="t-key">Content-Type:</span> application/json</div>
+                    <div class="terminal-line"><span class="t-key">Authorization:</span> Bearer eyJhbGciOiJSUzI1Ni...</div>
+                    <div class="terminal-divider"></div>
+                    <div class="terminal-response">
+                      <span class="t-code">HTTP/1.1 200 OK</span>
+                      <pre><code>{
+  "token_type": "Bearer",
+  "expires_in": 3600,
+  "role": "ROLE_ORGANIZER",
+  "key_signature": "RSA-SHA256-VALID",
+  "granted_authorities": [
+    "EVENT_CREATE",
+    "EVENT_UPDATE",
+    "BOOKING_VIEW"
+  ]
+}</code></pre>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJECT 2: E-Commerce Web Application -->
+          <article class="project-showcase spotlight-card" data-tilt data-reveal>
+            <div class="project-badge-row">
+              <span class="project-tag-normal">Full-Stack MVC System</span>
+              <span class="project-year">2025</span>
+            </div>
+
+            <div class="project-grid">
+              <div class="project-details">
+                <div class="project-header">
+                  <span class="project-index-num">PROJECT_02</span>
+                  <h3 class="project-heading">Full-Stack E-Commerce Platform</h3>
+                </div>
+
+                <p class="project-summary">
+                  An end-to-end e-commerce web platform engineered using Spring Boot and Thymeleaf on strict MVC principles. 
+                  Includes complete product catalogs, shopping cart workflows, session-based customer authentication, 
+                  and a comprehensive Admin Control Panel.
+                </p>
+
+                <div class="project-highlights">
+                  <div class="highlight-item">
+                    <span class="check-icon">✓</span>
+                    <div>
+                      <strong>Dedicated Admin Control Panel:</strong>
+                      <span>Granular management of product listings, inventory quantities, category hierarchies, and user order lifecycles.</span>
+                    </div>
+                  </div>
+                  <div class="highlight-item">
+                    <span class="check-icon">✓</span>
+                    <div>
+                      <strong>Session-Based Auth & Cart Persistence:</strong>
+                      <span>User login and registration with session management, preventing unauthorized customer order actions.</span>
+                    </div>
+                  </div>
+                  <div class="highlight-item">
+                    <span class="check-icon">✓</span>
+                    <div>
+                      <strong>Clean Layered MVC:</strong>
+                      <span>Structured separation of Controller, Service, and Repository layers for high maintainability.</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="tech-stack-pills">
+                  <span>Java</span>
+                  <span>Spring Boot</span>
+                  <span>Hibernate / JPA</span>
+                  <span>Thymeleaf</span>
+                  <span>MySQL</span>
+                  <span>HTML5 / CSS3</span>
+                </div>
+
+                <div class="project-actions">
+                  <a href="https://github.com/keshav-144" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm magnetic">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                    <span>View Repository</span>
+                  </a>
+                  <button class="btn btn-ghost btn-sm inspect-mvc-trigger magnetic" data-project="ecommerce">
+                    <span>Inspect MVC Pattern</span>
+                  </button>
+                </div>
+              </div>
+
+              <!-- Interactive Visual Mockup -->
+              <div class="project-visual">
+                <div class="visual-terminal browser-mockup">
+                  <div class="terminal-bar">
+                    <span class="term-circle red"></span>
+                    <span class="term-circle yellow"></span>
+                    <span class="term-circle green"></span>
+                    <span class="term-title">Storefront & Admin Dashboard</span>
+                  </div>
+                  <div class="browser-body">
+                    <div class="mini-admin-stats">
+                      <div class="stat-pill"><small>Active Products</small><strong>128</strong></div>
+                      <div class="stat-pill"><small>Orders Today</small><strong>42</strong></div>
+                      <div class="stat-pill"><small>Inventory Status</small><strong class="green-text">Normal</strong></div>
+                    </div>
+                    <div class="mock-table">
+                      <div class="mock-row head">
+                        <span>Product</span><span>Price</span><span>Category</span><span>Stock</span>
+                      </div>
+                      <div class="mock-row">
+                        <span>Spring in Action</span><span>$49.99</span><span>Books</span><span>In Stock</span>
+                      </div>
+                      <div class="mock-row">
+                        <span>Mechanical Keyboard</span><span>$119.00</span><span>Hardware</span><span>24 left</span>
+                      </div>
+                      <div class="mock-row">
+                        <span>USB-C Hub 8-in-1</span><span>$34.50</span><span>Accessories</span><span>18 left</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJECT 3: Student Management System -->
+          <article class="project-showcase spotlight-card" data-tilt data-reveal>
+            <div class="project-badge-row">
+              <span class="project-tag-normal">Enterprise CRUD Engine</span>
+              <span class="project-year">2025</span>
+            </div>
+
+            <div class="project-grid">
+              <div class="project-details">
+                <div class="project-header">
+                  <span class="project-index-num">PROJECT_03</span>
+                  <h3 class="project-heading">Student Management System</h3>
+                </div>
+
+                <p class="project-summary">
+                  A high-efficiency web-based student administration engine featuring complete CRUD (Create, Read, Update, Delete) 
+                  workflows, dynamic course enrollment records, and persistence through Spring Data JPA / Hibernate and MySQL.
+                </p>
+
+                <div class="project-highlights">
+                  <div class="highlight-item">
+                    <span class="check-icon">✓</span>
+                    <div>
+                      <strong>Full CRUD Lifecycle:</strong>
+                      <span>Seamless student onboarding, real-time profile editing, batch listing, and safe soft-delete flows.</span>
+                    </div>
+                  </div>
+                  <div class="highlight-item">
+                    <span class="check-icon">✓</span>
+                    <div>
+                      <strong>Relational Persistence:</strong>
+                      <span>MySQL table integration through Spring Data JPA repositories with derived query methods and pagination.</span>
+                    </div>
+                  </div>
+                  <div class="highlight-item">
+                    <span class="check-icon">✓</span>
+                    <div>
+                      <strong>Dynamic Server Templates:</strong>
+                      <span>Thymeleaf templates integrated with Spring MVC Model attributes and validation feedback.</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="tech-stack-pills">
+                  <span>Spring Boot</span>
+                  <span>Spring Data JPA</span>
+                  <span>Hibernate</span>
+                  <span>Thymeleaf</span>
+                  <span>MySQL</span>
+                  <span>Bootstrap/CSS</span>
+                </div>
+
+                <div class="project-actions">
+                  <a href="https://github.com/keshav-144" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm magnetic">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                    <span>View Repository</span>
+                  </a>
+                </div>
+              </div>
+
+              <!-- Visual Mockup -->
+              <div class="project-visual">
+                <div class="visual-terminal browser-mockup">
+                  <div class="terminal-bar">
+                    <span class="term-circle red"></span>
+                    <span class="term-circle yellow"></span>
+                    <span class="term-circle green"></span>
+                    <span class="term-title">CRUD Records Console</span>
+                  </div>
+                  <div class="browser-body">
+                    <div class="crud-mock-preview">
+                      <div class="crud-badge">JpaRepository&lt;Student, Long&gt;</div>
+                      <div class="crud-code">
+                        <code>studentRepo.findAll(PageRequest.of(page, 10));</code>
+                      </div>
+                      <div class="crud-status">
+                        <span class="tag-op success">CREATE: 201</span>
+                        <span class="tag-op info">READ: 200</span>
+                        <span class="tag-op warning">UPDATE: 200</span>
+                        <span class="tag-op danger">DELETE: 204</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- RESUME HUB SECTION (Dedicated for keshav_kumar_resume_1) -->
+    <section class="section" id="resume-hub">
+      <div class="section-container">
+        <div class="section-header" data-reveal>
+          <span class="section-tag">// 05. OFFICIAL CREDENTIALS</span>
+          <h2 class="section-title">Resume & <span class="gradient-text">Verification Hub</span></h2>
+          <p class="section-subtitle">Direct access to Keshav Kumar's official resume in PDF, Web HTML, and interactive views.</p>
+        </div>
+
+        <div class="resume-hub-card spotlight-card" data-tilt data-reveal>
+          <div class="resume-hub-content">
+            <div class="resume-file-icon">
+              <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+            </div>
+            <div class="resume-text-info">
+              <span class="resume-file-badge">OFFICIAL RESUME · KESHAV_KUMAR_RESUME_1.PDF</span>
+              <h3>Keshav Kumar — Java Developer Resume</h3>
+              <p>
+                Includes complete academic history, technical skills matrix, professional training at Qspiders, 
+                SDK ITS, and MENTORTCA, plus architectural breakdown of 3 production projects.
+              </p>
+              <div class="resume-tags">
+                <span>PDF Format</span>
+                <span>Web HTML Version</span>
+                <span>Verified May 2026 Grad</span>
+                <span>Contact Details Verified</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="resume-hub-actions">
+            <!-- 1-Click PDF Download -->
+            <a href="Keshav_Kumar_Resume_1.pdf" download="Keshav_Kumar_Resume_1.pdf" class="btn btn-primary btn-lg magnetic">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              <span>Download PDF Resume</span>
+            </a>
+
+            <!-- Quick Modal Preview -->
+            <button class="btn btn-outline btn-lg magnetic" id="openResumeModalFromHub">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+              <span>Quick Preview Modal</span>
+            </button>
+
+            <!-- Open HTML Resume -->
+            <a href="Keshav_Kumar_Resume.html" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-lg magnetic">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              <span>Open Web Resume (HTML)</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TIMELINE / JOURNEY SECTION -->
+    <section class="section alt-bg" id="timeline">
+      <div class="section-container">
+        <div class="section-header" data-reveal>
+          <span class="section-tag">// 06. EDUCATION & TRAINING</span>
+          <h2 class="section-title">The Learning <span class="gradient-text">Journey</span></h2>
+          <p class="section-subtitle">Academic foundations paired with intensive hands-on enterprise Java engineering programs.</p>
+        </div>
+
+        <div class="timeline-container" id="timelineContainer">
+
+          <!-- Qspiders -->
+          <div class="timeline-node" data-tilt data-reveal="left" style="--reveal-delay: 0ms;">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content spotlight-card">
+              <div class="timeline-date">Apr 2026 — Sep 2026</div>
+              <h3 class="timeline-company">Qspiders Training Institute</h3>
+              <div class="timeline-role">Java Full Stack Training</div>
+              <p class="timeline-desc">
+                Comprehensive professional training focusing on Core Java, Spring Boot, Hibernate ORM, and RESTful Web Services. 
+                Gained real-world experience in backend API architecture, database transaction management with MySQL, unit testing, 
+                and enterprise software design patterns.
+              </p>
+              <div class="timeline-tags">
+                <span>Core Java</span><span>Spring Boot</span><span>Hibernate</span><span>REST APIs</span><span>MySQL</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- SDK ITS -->
+          <div class="timeline-node" data-tilt data-reveal="left" style="--reveal-delay: 80ms;">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content spotlight-card">
+              <div class="timeline-date">Jul 2025 — Sep 2025 · Gurugram, Haryana</div>
+              <h3 class="timeline-company">SDK ITS Solution Pvt. Ltd.</h3>
+              <div class="timeline-role">Data Structures & Algorithms Training</div>
+              <p class="timeline-desc">
+                Developed in-depth algorithmic problem-solving capabilities in Java. Practiced data structures (Arrays, Linked Lists, Trees, Stacks, Queues) 
+                along with time/space complexity analysis to write performant code.
+              </p>
+              <div class="timeline-tags">
+                <span>Data Structures</span><span>Algorithms</span><span>Time Complexity</span><span>Problem Solving</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- MENTORTCA -->
+          <div class="timeline-node" data-tilt data-reveal="left" style="--reveal-delay: 160ms;">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content spotlight-card">
+              <div class="timeline-date">Feb 2025 — Apr 2025 · Gurugram, Haryana</div>
+              <h3 class="timeline-company">MENTORTCA TECHNOLOGY PVT. LTD.</h3>
+              <div class="timeline-role">Java Backend Development Training</div>
+              <p class="timeline-desc">
+                Hands-on practical training covering Core Java fundamentals, Object-Oriented Programming (OOP), JDBC database connections, 
+                Dependency Injection, and Spring Boot MVC architecture through applied project builds.
+              </p>
+              <div class="timeline-tags">
+                <span>OOP</span><span>JDBC</span><span>Spring Boot</span><span>MVC</span><span>Dependency Injection</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Gurugram University -->
+          <div class="timeline-node" data-tilt data-reveal="left" style="--reveal-delay: 240ms;">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content spotlight-card">
+              <div class="timeline-date">2022 — Expected May 2026 · Gurugram, Haryana</div>
+              <h3 class="timeline-company">Gurugram University</h3>
+              <div class="timeline-role">Bachelor of Technology — Computer Science & Engineering</div>
+              <p class="timeline-desc">
+                Rigorous computer science curriculum covering Operating Systems, Database Management Systems (DBMS), 
+                Computer Networks, Software Engineering, and Algorithmic Design.
+              </p>
+              <div class="timeline-meta-badge">
+                <strong>GPA: 7.6 / 10.0</strong> · First Class Standing
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="section" id="contact">
+      <div class="section-container">
+        <div class="section-header" data-reveal>
+          <span class="section-tag">// 07. GET IN TOUCH</span>
+          <h2 class="section-title">Let's Build the Next <span class="gradient-text">Backend Service</span></h2>
+          <p class="section-subtitle">I'm actively looking for entry-level Java Developer roles and backend engineering opportunities.</p>
+        </div>
+
+        <div class="contact-layout">
+          <!-- Contact Cards Info -->
+          <div class="contact-cards-wrap" data-reveal="left">
+            <a href="mailto:keshav93a@gmail.com" class="contact-info-card spotlight-card magnetic">
+              <div class="contact-card-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              </div>
+              <div class="contact-card-body">
+                <span class="card-label">Email Directly</span>
+                <span class="card-val">keshav93a@gmail.com</span>
+              </div>
+              <span class="contact-card-arrow">➔</span>
+            </a>
+
+            <a href="tel:+919350854280" class="contact-info-card spotlight-card magnetic">
+              <div class="contact-card-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              </div>
+              <div class="contact-card-body">
+                <span class="card-label">Call / WhatsApp</span>
+                <span class="card-val">+91 93508 54280</span>
+              </div>
+              <span class="contact-card-arrow">➔</span>
+            </a>
+
+            <a href="https://linkedin.com/in/keshavkumar2457" target="_blank" rel="noopener noreferrer" class="contact-info-card spotlight-card magnetic">
+              <div class="contact-card-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+              </div>
+              <div class="contact-card-body">
+                <span class="card-label">LinkedIn</span>
+                <span class="card-val">linkedin.com/in/keshavkumar2457</span>
+              </div>
+              <span class="contact-card-arrow">➔</span>
+            </a>
+
+            <a href="https://github.com/keshav-144" target="_blank" rel="noopener noreferrer" class="contact-info-card spotlight-card magnetic">
+              <div class="contact-card-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+              </div>
+              <div class="contact-card-body">
+                <span class="card-label">GitHub</span>
+                <span class="card-val">github.com/keshav-144</span>
+              </div>
+              <span class="contact-card-arrow">➔</span>
+            </a>
+          </div>
+
+          <!-- Direct Message Form -->
+          <div class="contact-form-container spotlight-card" data-tilt data-reveal="right">
+            <form id="contactForm" class="contact-form">
+              <h3 class="form-title">Send a Direct Message</h3>
+              <p class="form-desc">Whether you have a full-time role, internship, or technical question, my inbox is open.</p>
+
+              <div class="form-group">
+                <label for="formName">Your Name</label>
+                <input type="text" id="formName" required placeholder="e.g. Alex Morgan (Technical Recruiter)" />
+              </div>
+
+              <div class="form-group">
+                <label for="formEmail">Your Email</label>
+                <input type="email" id="formEmail" required placeholder="alex@company.com" />
+              </div>
+
+              <div class="form-group">
+                <label for="formSubject">Subject</label>
+                <input type="text" id="formSubject" required placeholder="Java Developer Opportunity / Spring Boot Role" />
+              </div>
+
+              <div class="form-group">
+                <label for="formMessage">Message</label>
+                <textarea id="formMessage" rows="4" required placeholder="Hi Keshav, we reviewed your projects and would like to discuss a Java Developer position..."></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-block magnetic" id="submitFormBtn">
+                <span>Send Message</span>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-left">
+        <span class="footer-brand">&lt;Keshav Kumar /&gt;</span>
+        <p class="footer-copy">
+          Designed & Developed with modern HTML5, CSS3 & JavaScript. 
+          Crafted for high-performance backend engineering showcases.
+        </p>
+      </div>
+
+      <div class="footer-center">
+        <span class="footer-heading">Quick Links</span>
+        <div class="footer-nav">
+          <a href="#about">About</a>
+          <a href="#architecture">Architecture</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#resume-hub">Resume</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </div>
+
+      <div class="footer-right">
+        <span class="footer-heading">Status</span>
+        <div class="footer-status-pill">
+          <span class="pulse-green"></span>
+          <span>Open for Java Developer roles (2026)</span>
+        </div>
+        <p class="copyright">© 2026 Keshav Kumar. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- RESUME PREVIEW MODAL -->
+  <div class="modal-overlay" id="resumeModal" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div class="modal-title-wrap">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+          <h3>Keshav Kumar — Resume Document</h3>
+        </div>
+        <div class="modal-header-actions">
+          <a href="Keshav_Kumar_Resume_1.pdf" download="Keshav_Kumar_Resume_1.pdf" class="btn btn-primary btn-sm">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            <span>Download PDF</span>
+          </a>
+          <button class="modal-close-btn" id="closeResumeModalBtn" aria-label="Close modal">✕</button>
+        </div>
+      </div>
+      <div class="modal-body">
+        <iframe src="Keshav_Kumar_Resume.html" title="Keshav Kumar Resume Preview" class="resume-iframe"></iframe>
+      </div>
+    </div>
+  </div>
+
+  <!-- FLOATING DEV TERMINAL (CLI) -->
+  <div class="dev-cli-drawer" id="cliDrawer">
+    <div class="cli-header">
+      <div class="cli-title">
+        <span class="cli-icon">⚡</span>
+        <span>keshav@portfolio-terminal:~$</span>
+      </div>
+      <div class="cli-actions">
+        <span class="cli-tip">Try: help, bio, skills, projects, contact, resume, clear</span>
+        <button class="cli-close-btn" id="closeCliBtn">✕</button>
+      </div>
+    </div>
+    <div class="cli-history" id="cliHistory">
+      <div class="cli-line">Welcome to Keshav's Interactive Developer Console v2.6!</div>
+      <div class="cli-line">Type <span class="cli-highlight">'help'</span> to see available commands or <span class="cli-highlight">'resume'</span> to view credentials.</div>
+    </div>
+    <div class="cli-input-bar">
+      <span class="cli-prompt">&gt;</span>
+      <input type="text" id="cliInput" placeholder="type a command (e.g. skills, projects)..." autocomplete="off" />
+    </div>
+  </div>
+
+  <!-- Floating CLI Launcher Button -->
+  <button class="floating-cli-trigger" id="openCliBtn" title="Open Interactive Developer CLI (Press ~)">
+    <span class="cli-btn-prompt">&gt;_</span>
+    <span class="cli-btn-text">Terminal</span>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
